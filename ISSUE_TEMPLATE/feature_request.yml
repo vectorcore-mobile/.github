@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest a new feature, interface or spec procedure to support.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: What would you like added?
+      description: Describe the feature and the problem it solves.
+    validations:
+      required: true
+
+  - type: input
+    id: spec
+    attributes:
+      label: Spec reference
+      description: The 3GPP TS, release and clause that defines it, if applicable.
+      placeholder: e.g. TS 23.167 §6.2 (Rel-17)
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: How you'd use it — network type, other elements involved, scale.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds you've tried, or how other implementations handle it.
