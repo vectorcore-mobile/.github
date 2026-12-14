@@ -1,0 +1,68 @@
+name: Bug report
+description: Something isn't working as the spec or docs say it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Security problems should not go here** — use the repo's Security tab → *Report a vulnerability*.
+
+        ⚠️ Scrub logs and captures of IMSIs, MSISDNs, Ki/OPc, IMEIs and other subscriber data before attaching them.
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release tag or commit hash you're running.
+      placeholder: e.g. v0.4.1 or 3f2a9c1
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you expected, and what actually happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Attach UE ...
+        2. Start a call ...
+        3. See error ...
+    validations:
+      required: true
+
+  - type: input
+    id: spec
+    attributes:
+      label: Spec reference
+      description: The 3GPP TS and clause that describes the expected behaviour, if you know it.
+      placeholder: e.g. TS 29.272 §7.2.3 (Rel-17)
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS and kernel, Go version, RAN (eNB/gNB), UE model, and any other core elements involved.
+      placeholder: |
+        OS / kernel:
+        Go version:
+        RAN:
+        UE:
+        Other core elements:
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant log output (scrubbed). This will be formatted as code.
+      render: shell
+
+  - type: markdown
+    attributes:
+      value: Drag scrubbed pcap files into the box above or into a comment after submitting.
