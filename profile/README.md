@@ -39,7 +39,6 @@ flowchart LR
     UPF --> IMS[IMS Core<br/>P/I/S-CSCF · IBCF · BGCF]
     IMS --- TAS[TAS]
     IMS --- SMSC[SMSC / IP-SM-GW]
-    IMS --- MCX[MCPTT AS]
     SMSC --- MMSC[MMSC]
     SMSC --- SMPP[SMPP Router]
 
