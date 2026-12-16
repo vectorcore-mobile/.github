@@ -30,10 +30,10 @@ flowchart LR
     SGW --> UPF[SMF / UPF<br/>PGW-C / PGW-U]
     EPDG --> UPF
     TWAG --> UPF
-    TWAG --> AAA
+    TWAG --> DRA
 
     MME --- DRA{{DRA}}
-    EPDG --- AAA[AAA]
+    EPDG --- DRA
     AAA --- DRA
     DRA --- HSS[(HSS / UDM / UDR<br/>PCRF / PCF / EIR)]
 
