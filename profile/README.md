@@ -40,7 +40,6 @@ flowchart LR
     IMS --- TAS[TAS]
     IMS --- SMSC[SMSC / IP-SM-GW]
     SMSC --- MMSC[MMSC]
-    SMSC --- SMPP[SMPP Router]
 
     MME --- ESMLC[E-SMLC]
     ESMLC --- GMLC[GMLC]
