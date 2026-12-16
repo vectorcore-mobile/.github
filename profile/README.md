@@ -42,7 +42,7 @@ flowchart LR
     SMSC --- MMSC[MMSC]
 
     MME --- ESMLC[E-SMLC]
-    ESMLC --- GMLC[GMLC]
+    MME --- GMLC[GMLC]
     EAG[CAP Alert Gateway] --> CBC[CBC / CBE] --> MME
 ```
 
