@@ -40,6 +40,7 @@ flowchart LR
     UPF --> IMS[IMS Core<br/>P/I/S-CSCF · IBCF · BGCF]
     IMS --- TAS[TAS]
     IMS --- SMSC[SMSC / IP-SM-GW]
+    IMS ---> DRA
     SMSC --- MMSC[MMSC]
     SMSC-. SGd .-> DRA 
     MME --- ESMLC[E-SMLC]
