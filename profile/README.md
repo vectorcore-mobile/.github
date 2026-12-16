@@ -30,6 +30,7 @@ flowchart LR
     SGW --> UPF[SMF / UPF<br/>PGW-C / PGW-U]
     EPDG --> UPF
     TWAG --> UPF
+    TWAG --> AAA
 
     MME --- DRA{{DRA}}
     EPDG --- AAA[AAA]
