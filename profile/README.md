@@ -40,7 +40,7 @@ flowchart LR
     IMS --- TAS[TAS]
     IMS --- SMSC[SMSC / IP-SM-GW]
     SMSC --- MMSC[MMSC]
-
+    SMSC-. SGd .-> DRA 
     MME --- ESMLC[E-SMLC]
     MME --- GMLC[GMLC]
     EAG[CAP Alert Gateway] --> CBC[CBC / CBE] --> MME
